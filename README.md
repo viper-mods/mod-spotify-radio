@@ -29,9 +29,12 @@ By default (Radio OFF = Spotify mode), tuning the in-game radio wheel to OFF sta
 4. Copy the **Client ID**
 
 ### 2. Build
+`Cargo.toml` takes VIper from GitHub, pinned by commit, so the mod builds on its own:
+
 ```sh
-# Build the in-game mod DLL
-cd spotify-radio && cargo build --release
+# Build the in-game mod DLL (from the repository root)
+rustup target add x86_64-pc-windows-msvc
+cargo build --release --locked
 # -> target/x86_64-pc-windows-msvc/release/viper_spotify_radio.dll
 
 # Build the companion bridge
@@ -79,6 +82,14 @@ With viper_console installed:
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-whovswho80g-yellow?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/whovswho80g)
 
 **Buy Me a Coffee:** https://buymeacoffee.com/whovswho80g
+
+## Releasing
+
+The VIper store builds every release of the mod DLL from this repository on GitHub Actions. Bump
+`version` in `Cargo.toml`, add a `## v<version>` section to `CHANGELOG.md`, and merge the change
+into `main` through a pull request. See
+[docs/mod-repos.md](https://github.com/viper-community/viper/blob/main/docs/mod-repos.md).
+Don't edit `.github/` or `CODEOWNERS`: they come from the VIper template.
 
 ## License
 GPL-3.0-or-later (same as VIper)

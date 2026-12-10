@@ -1,0 +1,9 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "spotify-radio"
+dll = "viper_spotify_radio.dll"
+name = "Spotify Radio"
+description = "Links Spotify to GTA VI's in-game car radio. Auto-plays/pauses Spotify when tuning radio to OFF. Requires Spotify Premium."
+license = "GPL-3.0-or-later"
+abi = 2
+upstream = "https://github.com/whovswho802-lang/gta6-spotify-radio-mod"
+ui = "viper_spotify_radio.ui.html"
