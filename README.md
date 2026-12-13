@@ -73,6 +73,8 @@ With viper_console installed:
 
 ## Credits
 - **VIper modding framework** by [viper-community](https://gitlab.com/viper-mods-group/viper) (GPL-3.0) — the mod loader, Rust SDK, and patcher
+- **DrTai** (`@dr.tai`, [Discord](https://discord.com/users/559276036945084417), [GitHub](https://github.com/whovswho802-lang)) — author
+
 - **VIctory** (Xbox emulator) by [Marvisak](https://github.com/Marvisak/VIctory) and [trustno1-coder](https://github.com/trustno1-coder/VIctory-NVIDIA)
 - **Spotify Web API** by Spotify
 - **GTA VI** by Rockstar Games / Take-Two Interactive
